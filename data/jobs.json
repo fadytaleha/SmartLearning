@@ -1,0 +1,88 @@
+{
+  "_lisez_moi": "Référentiel métiers : pour chaque métier, les compétences essentielles (identifiants de skills.json). Liste construite à la main ; à comparer avec les compétences essentielles du métier dans ESCO (esco.ec.europa.eu) avant la soutenance. domains = catégories Coursera du métier (léger bonus aux cours de ces catégories).",
+  "jobs": {
+    "data_analyst": {
+      "label_fr": "Data Analyst",
+      "skills": [
+        "excel",
+        "sql",
+        "statistics",
+        "python",
+        "data_wrangling",
+        "data_viz",
+        "business_analysis"
+      ],
+      "domains": [
+        "DataScience",
+        "Business",
+        "Math and Logic",
+        "Computer Science"
+      ]
+    },
+    "data_scientist": {
+      "label_fr": "Data Scientist",
+      "skills": [
+        "python",
+        "statistics",
+        "linear_algebra",
+        "sql",
+        "data_wrangling",
+        "data_viz",
+        "machine_learning",
+        "deep_learning"
+      ],
+      "domains": [
+        "DataScience",
+        "Computer Science",
+        "Math and Logic"
+      ]
+    },
+    "web_developer": {
+      "label_fr": "Développeur web",
+      "skills": [
+        "html_css",
+        "javascript",
+        "frontend_framework",
+        "backend",
+        "sql",
+        "git"
+      ],
+      "domains": [
+        "Computer Science",
+        "Information Technology"
+      ]
+    },
+    "cybersecurity_analyst": {
+      "label_fr": "Analyste cybersécurité",
+      "skills": [
+        "networking",
+        "linux",
+        "python",
+        "security_fundamentals",
+        "network_security",
+        "cryptography",
+        "incident_response"
+      ],
+      "domains": [
+        "Information Technology",
+        "Computer Science"
+      ]
+    },
+    "it_project_manager": {
+      "label_fr": "Chef de projet IT",
+      "skills": [
+        "it_fundamentals",
+        "project_management",
+        "agile",
+        "risk_management",
+        "budgeting",
+        "stakeholder_communication"
+      ],
+      "domains": [
+        "Information Technology",
+        "Business",
+        "Computer Science"
+      ]
+    }
+  }
+}

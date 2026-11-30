@@ -1,0 +1,15 @@
+{
+  "_lisez_moi": "Profils de test pour l'évaluation. Vous pouvez les modifier ou en ajouter AVANT de lancer « python evaluate.py prepare ».",
+  "profiles": [
+    {"id": "P01", "description": "Étudiant L2 informatique, connaît Python, vise la data science", "target_job": "data_scientist", "known_skills": ["python"], "level": "Beginner", "hours_per_week": 8, "prefer_practice": false, "interests": ""},
+    {"id": "P02", "description": "Diplômée en gestion, maîtrise Excel, veut devenir Data Analyst", "target_job": "data_analyst", "known_skills": ["excel"], "level": "Beginner", "hours_per_week": 6, "prefer_practice": false, "interests": "finance"},
+    {"id": "P03", "description": "Débutant complet qui veut faire du développement web, préfère pratiquer", "target_job": "web_developer", "known_skills": [], "level": "Beginner", "hours_per_week": 10, "prefer_practice": true, "interests": ""},
+    {"id": "P04", "description": "Technicien réseau qui veut passer en cybersécurité", "target_job": "cybersecurity_analyst", "known_skills": ["networking", "linux"], "level": "Intermediate", "hours_per_week": 6, "prefer_practice": false, "interests": ""},
+    {"id": "P05", "description": "Développeur qui veut devenir chef de projet IT", "target_job": "it_project_manager", "known_skills": ["it_fundamentals"], "level": "Intermediate", "hours_per_week": 5, "prefer_practice": false, "interests": ""},
+    {"id": "P06", "description": "Étudiant en statistiques, aucune programmation, vise la data science, intéressé par la santé", "target_job": "data_scientist", "known_skills": ["statistics", "linear_algebra"], "level": "Intermediate", "hours_per_week": 12, "prefer_practice": false, "interests": "health care medicine"},
+    {"id": "P07", "description": "Développeur front-end qui veut devenir développeur complet (back-end)", "target_job": "web_developer", "known_skills": ["html_css", "javascript", "git"], "level": "Intermediate", "hours_per_week": 8, "prefer_practice": true, "interests": ""},
+    {"id": "P08", "description": "Débutante complète qui vise la cybersécurité", "target_job": "cybersecurity_analyst", "known_skills": [], "level": "Beginner", "hours_per_week": 10, "prefer_practice": false, "interests": ""},
+    {"id": "P09", "description": "Analyste marketing qui connaît SQL et Excel, vise Data Analyst", "target_job": "data_analyst", "known_skills": ["excel", "sql"], "level": "Intermediate", "hours_per_week": 5, "prefer_practice": false, "interests": "marketing"},
+    {"id": "P10", "description": "Data analyst expérimenté qui veut passer Data Scientist", "target_job": "data_scientist", "known_skills": ["python", "sql", "statistics", "data_wrangling", "data_viz"], "level": "Advanced", "hours_per_week": 6, "prefer_practice": false, "interests": ""}
+  ]
+}

@@ -378,10 +378,11 @@ c4.metric("Durée estimée", f"{result['total_weeks']} semaines")
 
 st.markdown("<br>", unsafe_allow_html=True)
 
-tab_parcours, tab_planning, tab_analyse = st.tabs([
+tab_parcours, tab_planning, tab_analyse, tab_feedback = st.tabs([
     "🧭 Feuille de route & Compétences",
     "📅 Calendrier d'apprentissage",
-    "✨ Méthodologie de recommandation"
+    "✨ Méthodologie de recommandation",
+    "💬 Retours & Évolution IA"
 ])
 
 with tab_parcours:
